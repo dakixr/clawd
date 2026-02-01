@@ -22,7 +22,7 @@ htmx-extensions/
 
 ## Django Projects Status
 
-**NOT UPDATED** - Django projects continue to use their own copies:
+**Current state:** Django projects continue to use their own copies:
 
 - `costcompiler/static/js/hx-ext/` - Original copies maintained
 - `ionisium/static/js/hx-ext/` - Original copies maintained
@@ -32,7 +32,7 @@ The monorepo serves as a centralized location for development and versioning, bu
 ## Old Projects (Deprecated)
 
 - `/Users/dakixr/dev/htmx-global-indicator/` - Standalone project (can be archived)
-- Copies in `costcompiler/static/js/hx-ext/` and `ionisium/static/js/hx-ext/` - Replaced by symlinks
+- Copies in `costcompiler/static/js/hx-ext/` and `ionisium/static/js/hx-ext/` - Still local copies (not symlinked)
 
 ## Benefits
 

@@ -97,7 +97,7 @@
 
 ## Automation helpers
 
--  can gather heartbeat context (status + calendar window + last-check state) without sending anything.
+- `scripts/hb_pack.sh` can gather heartbeat context (status + calendar window + last-check state) without sending anything.
 - Use it to draft a short update.
 
 ## Permission boundary

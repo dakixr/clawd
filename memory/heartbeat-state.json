@@ -1,11 +1,11 @@
 {
   "lastChecks": {
-    "email": 1738410900,
-    "reminders": 1738416270,
-    "weather": 1738388700,
-    "system": 1738416900,
+    "email": 0,
+    "reminders": 0,
+    "weather": 0,
+    "system": 0,
     "news": 0,
-    "calendar": 1738416900
+    "calendar": 0
   },
-  "lastRotation": 1738416900
+  "lastRotation": 0
 }
